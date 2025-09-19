@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>YOASOBI Welcome</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    function goToHome() {
+      document.getElementById('welcome').classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = 'home.html';
+      }, 1000);
+    }
+  </script>
+</head>
+<body>
+  <div id="welcome" class="welcome-screen" onclick="goToHome()">
+    <img src="images/welcome.png" alt="YOASOBI Welcome" loading="lazy">
+    <div class="click-message">沈むように／溶けてゆくように──</div>
+  </div>
+</body>
+</html>
