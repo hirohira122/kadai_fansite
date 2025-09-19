@@ -423,3 +423,29 @@ ul {
   0% { opacity: 0; transform: translateY(20px); }
   100% { opacity: 1; transform: translateY(0); }
 }
+
+/*----------------------------------
+   Responsive (スマホ対応)
+----------------------------------*/
+@media (max-width: 768px) {
+  .works-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .work-card,
+  .work-item {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .header_nav a {
+    font-size: 16px;
+  }
+
+  .hero-text h2 {
+    font-size: 24px;
+  }
+  .hero-text p {
+    font-size: 14px;
+  }
+}
